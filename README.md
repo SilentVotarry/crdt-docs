@@ -1,4 +1,4 @@
-# ✨ Synora Docs — Real-Time Collaborative CRDT Document Suite
+# ✨ CRDT-Docs — Real-Time Collaborative CRDT Document Suite
 
 A modern, production-ready, full-stack collaborative document platform modeled after **Google Docs**, powered by **CRDTs (Yjs YATA algorithm)**, **TipTap/ProseMirror**, **WebSockets**, **IndexedDB dual-layer persistence**, **live cursor presence**, **active workzone collision detection**, and an integrated **Synora AI Writing Assistant**.
 
